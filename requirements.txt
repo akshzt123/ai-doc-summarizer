@@ -1,0 +1,11 @@
+flask
+flask-cors
+langchain
+langchain-openai
+chromadb
+pypdf
+python-dotenv
+tiktoken
+openai
+# Optional local embeddings (no API key required)
+sentence-transformers
